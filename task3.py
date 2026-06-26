@@ -5,4 +5,4 @@ def rate_credit(income, debt):
     if debt_ratio > 40:
         return "Відмовлено: високе кредитне навантаження"
     return "Схвалено"
-print(rate_credit(40000, 18000))
+print(rate_credit(18000, 18000))
