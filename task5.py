@@ -6,6 +6,6 @@ def analyse_stores(target_sales, *revenues):
             completed_plan += 1
 
 
-    print(f"Total revenues: {total_revenues}")
-    print(f"Completed plan: {completed_plan}")
-analyse_stores(50000, 45000, 52000, 60000, 30000)
+    return total_revenues,  completed_plan
+total_revenues,  completed_plan = analyse_stores(50000, 45000, 52000, 60000, 30000)
+print(f"Sales: {total_revenues}, completed: {completed_plan}")
